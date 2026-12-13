@@ -39,7 +39,7 @@ public class bai033 {
         }
 
         if(n ==9){
-            System.out.println("nine");
+            System.out.println("Nine");
         }
 
         if(n ==10){
