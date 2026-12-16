@@ -10,6 +10,7 @@ public class bai047 {
  
         if( n < 0){
             System.out.println("No");
+            return;
         }
 
         long k = (long) Math.sqrt(n);
