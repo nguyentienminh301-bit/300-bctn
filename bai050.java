@@ -25,7 +25,6 @@ public class bai050 {
 
         System.out.println(sum);
 
-
         sc.close();
     }
 }
