@@ -13,6 +13,7 @@ public class bai058 {
             int digit = a % 10;
             if (digit % 2 != 0){
                 System.out.printf("%d ", digit);
+                hasOdd = true;
             }
             a = a/ 10;
 
